@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Players Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏅 Our Sport Players</h1>
+    </header>
+
+    <div class="sports-container">
+
+        <div class="sport-card" onclick="showInfo('Soccer')">
+            <img src="https://i.imgur.com/7yUvePI.jpg" alt="Soccer Player">
+            <h2>Soccer</h2>
+        </div>
+
+        <div class="sport-card" onclick="showInfo('Volleyball')">
+            <img src="https://i.imgur.com/XN4wStR.jpg" alt="Volleyball Player">
+            <h2>Volleyball</h2>
+        </div>
+
+        <div class="sport-card" onclick="showInfo('Football')">
+            <img src="https://i.imgur.com/Q6aZtF1.jpg" alt="Football Player">
+            <h2>Football</h2>
+        </div>
+
+        <div class="sport-card" onclick="showInfo('Badminton')">
+            <img src="https://i.imgur.com/ppXK8G9.jpg" alt="Badminton Player">
+            <h2>Badminton</h2>
+        </div>
+
+    </div>
+
+    <div id="infoBox"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
